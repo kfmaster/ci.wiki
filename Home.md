@@ -9,7 +9,7 @@ Following are my planned goals for this project:
 
 3. Make this project itself developed using this ci tool;
  
-4. Use docker-compose (and/or crane) to compose all the containers in this project (to learn docker-composer);
+4. Use docker-compose (and/or crane) to compose all the containers in this project (to learn docker-compose);
 
 5. Use Ansible playbooks to replace the shell scripts and make the Dockerfile more flexible (to learn Ansible);
 
